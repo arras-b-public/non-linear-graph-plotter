@@ -1,22 +1,18 @@
-"""
-system.py : describes ONE two-dimensional system:
+# describes ONE two-dimensional system:
+# x' = f(x, y)
+# y' = g(x, y)
+# You give it the equations as text, e.g.  "x*(3 - x - 2*y)".
+# Any name other than x and y (like r, mu, a, b) are treated as a PARAMETER
+# (a number you can change with a slider)
+# THUS WRITING MULTIPLICATION AS "xy" and not "x*y"  WILL RESULT IN "xy" BE TRATED AS A PARAMETER
+# TODO should be fixed now, but make sure
 
-        x' = f(x, y)
-        y' = g(x, y)
-
-You give it the equations as text, e.g.  "x*(3 - x - 2*y)".
-Any name other than x and y (like r, mu, a, b) is treated as a PARAMETER
-(a number you can change with a slider)
-THUS WRITING MULTIPLICATION AS "xy" and not "x*y"  WILL RESULT IN "xy" BE TRATED AS A PARAMETER
-
-
-the text is evaluated directly with Python's eval, using a small whitelist of math functions
-the Jacobian is computed numerically with finite differences
-"""
+# the text is evaluated directly with Python's eval
+# the jacobian is computed numerically with finite differences
 
 import numpy as np
 
-# Functions and constants allowed inside equations
+# functions and constants allowed inside equations
 MATH = {
     "sin": np.sin, "cos": np.cos, "tan": np.tan,
     "exp": np.exp, "log": np.log, "sqrt": np.sqrt,

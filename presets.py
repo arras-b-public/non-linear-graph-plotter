@@ -1,13 +1,12 @@
-"""
-presets.py : example systems taken from the book
+# Each preset is a dictionary:
+#   f, g:      the equations as text
+#   params:     {name: (start value, slider min, slider max)}
+#   xlim, ylim: the window to show
+#   starts:     a few trajectory start points drawn when the app opens
+#   note:       where it is in the book / what to look for / general comments
 
-Each preset is a dictionary:
-    f, g      the equations as text
-    params    {name: (start value, slider min, slider max)}
-    xlim,ylim the window to show
-    starts    a few trajectory start points drawn when the app opens
-    note      where it is in the book / what to look for / general comments
-"""
+# TODO make this into JSON so can more easily add presets, without actually touching the code
+
 
 PRESETS = {
     "rabbits_vs_sheep": {

@@ -1,19 +1,18 @@
-"""
-main.py : entry point of the program
-
-How to use:
-
-    python main.py                                  opens the help/man page                      
-    python main.py preset                           opens the preset "preset"
-    python main.py --list                           shows all preset names
-    python main.py --custom "f" "g"                 custom system of equation
-    python main.py --help                           opens the help/man page 
-    python main.py -h                               opens the help/man page
-"""
-
 import sys
 from presets import PRESETS
 from app import PhasePlaneApp
+
+
+
+# How to use:
+
+# python main.py                                  opens the help/man page                      
+# python main.py preset                           opens the preset "preset"
+# python main.py --list                           shows all preset names
+# python main.py --custom "f" "g"                 custom system of equation
+# python main.py --help                           opens the help/man page 
+# python main.py -h                               opens the help/man page
+
 
 
 

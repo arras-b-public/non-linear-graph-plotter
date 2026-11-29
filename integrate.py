@@ -3,17 +3,17 @@ from scipy.integrate import solve_ivp
  
  
 def trajectory(system, x0, y0, t_max=30.0, backward=False, bound=50.0):
-    # integrate from the start point (x0, y0).
+    # integrate from the start point (x0, y0)
  
     # backward=True runs time in reverse. That is how to draw the stable manifold of a saddle point
  
     # bound: if the trajectory leaves the box |x|,|y| < bound we stop
     # (otherwise a blow-up to infinity would run forever)
  
-    # Returns two lists: all the x values and all the y values.
+    # Returns two lists: all the x values and all the y values
  
 
-    # this function acts as an "event" trigger .
+    # this function acts as an "event" trigger 
     # signals to solver to stop computing trajecory when system
     # is off screen (i.e. greater than the bound)
     def left_the_box(t, state): # state represent the current x and y position, t is the time
